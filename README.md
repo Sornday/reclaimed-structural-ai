@@ -28,4 +28,4 @@ See `requirements.txt` for package dependencies.
 
 Curated and maintained by **Sunday Otu**  
 PhD Researcher | Structural Engineer | Python Developer  
-LinkedIn: https://www.linkedin.com/in/sunday-otu-2a598325/
+LinkedIn: https://www.linkedin.com/in/sornday
